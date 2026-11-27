@@ -18,9 +18,9 @@ public void unknownTest() {
     - Hur skiljer de sig i minneskomplexitet? (tar de lika mycket minne att köra?)
 
 ### Presentation av lösningar (15 min)
-- 11.1 & 11.2
-- 11.3 & 11.4
-- Testing
+- Comparable
+- Selection- & Insertion sort
+- Sequential- & Binary search
 
 ### PAUS
 
