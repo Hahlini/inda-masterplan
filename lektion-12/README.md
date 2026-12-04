@@ -8,7 +8,7 @@
 
 ### Diskussion (10 min)
 - Vi vet att linjärsökning tillhör $O(n)$, men tillhör den $O(n^2)$? Varför / varför inte?
-- Hur skiljer sig $O(f(n)$, $\Omega(f(n)$ och $Θ(f(n))$?
+- Hur skiljer sig $O(f(n))$, $\Omega(f(n))$ och $Θ(f(n))$?
 - Vi har en algoritm som vi vet tillhör $\Omega(n)$, men tillhör den $\Omega(n^2)$. Varför / varför inte?
 - **(valfri, svår)** Vi ska analysera binärsökningens tidskomplexitet, både för bästa och sämst fallet. Vi vet att Big-O tidskomplexiteten i värsta fall är $O(log(n))$. Med värsta fallet menar vi fallet där elementet inte finns i vår lista.
     - Bästa fallet: Det första elementet vi kollar på är det vi söker
