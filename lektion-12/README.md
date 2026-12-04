@@ -4,6 +4,7 @@
 ## Lektionsupplägg
 
 ### Info
+- Johan gör en rättelse
 
 ### Diskussion (10 min)
 - Vi vet att linjärsökning tillhör $O(n)$, men tillhör den $O(n^2)$? Varför / varför inte?
@@ -18,12 +19,12 @@
         - $O(log(n))$: Det behövs *mest* $log(n)$ steg för att säga att elementet vi söker inte finns i listan
 
 ### Presentation av lösningar (15 min)
-- 12.1, 12.2, 12.3
-- 12.4, 12.5
-- 12.6, 12.7, Testing
+- `Running times`, `Largest n`, `Rate of growth` & `True or false` - 12.1, 12.2, 12.3
+- `Counting a nested loop`, `Loop complexity` & `Big O` - 12.4, 12.5
+- `Reverse`, `Tester` & `Insertion vs selection sort` - 12.6, 12.7, Testing
 
 ### Lektion (resteeen)
 
 ### PAUS
 
-### Advent of Code 2025
+### Advent of Code 2026
